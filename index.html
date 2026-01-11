@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background-color: rgba(0, 0, 0, 0.75);">
+    <div class="rg">Register</div>
+    <section
+        style="padding: 20px; border: 1px solid white; margin: 60px; border-radius: 25px; background-color: rgba(0, 0, 0, 0.336); margin: 50px 250px;">
+        <form action="" class="hero">
+            <div class="fs">
+                <label class="ls" for="">Firstname</label>
+                <input class="it" type="text" placeholder="Enter Your Firstname" required>
+            </div>
+            <div class="fs">
+                <label class="ls" for="">Lastname</label>
+                <input class="it" type="text" placeholder="Enter Your Lastname" required>
+            </div>
+            <div class="fs">
+                <label class="ls" for="">Age</label>
+                <input class="it" type="number" placeholder="Enter Your Age" required>
+            </div>
+            <div class="fs">
+                <label class="ls" for="">E-mail Address</label>
+                <input type="email" class="it" placeholder="Enter Your E-mail Address" required>
+            </div>
+            <div class="fs">
+                <label class="ls" for="">Home Address</label>
+                <input type="text" class="it" placeholder="Enter Your Home Address" required>
+            </div>
+            <div class="fs">
+                <label class="ls" for="">Office Address</label>
+                <input type="text" class="it" placeholder="Enter your Office Address" required>
+            </div>
+            <div class="fs">
+                <label class="ls" for="">Gender</label>
+                <select name="Gender" id="Gender" class="ph">
+                    <option value="male"> Male</option>
+                    <option value="female"> female</option>
+                </select>
+            </div>
+            <div class="fs">
+                <textarea name="about" id="about" placeholder="Tell us about yourself" class="ta"></textarea>
+            </div>
+        </form>
+        <button class="btn">Submit</button>
+    </section>
+</body>
+
+</html>
